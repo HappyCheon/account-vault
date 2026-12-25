@@ -165,6 +165,8 @@
   .site-name { font-size: 1.06rem; font-weight: 800; letter-spacing: -.01em; overflow-wrap: anywhere; }
   .badge { font-size: .7rem; font-weight: 800; padding: 3px 8px; border-radius: 999px; white-space: nowrap; background: #f1f5f9; color: #475569; }
   .badge[data-cat="AI·개발"] { background: #eef2ff; color: #4338ca; }
+  .badge[data-cat="구글"] { background: #e8f0fe; color: #1a73e8; }
+  .badge[data-cat="깃허브"] { background: #f3f4f6; color: #111827; }
   .badge[data-cat="쇼핑·생활"] { background: #ecfdf5; color: #047857; }
   .badge[data-cat="금융"] { background: #fff7ed; color: #c2410c; }
   .badge[data-cat="블로그·체험단"] { background: #fdf2f8; color: #be185d; }
@@ -419,6 +421,8 @@
       <label for="f-category">분류</label>
       <select id="f-category">
         <option value="AI·개발">AI·개발</option>
+        <option value="구글">구글</option>
+        <option value="깃허브">깃허브</option>
         <option value="쇼핑·생활">쇼핑·생활</option>
         <option value="금융">금융</option>
         <option value="블로그·체험단">블로그·체험단</option>
@@ -520,7 +524,7 @@
   var VAULT_TABLE = 'account_vault';
   var META_TABLE = 'account_vault_meta';
   var META_ID = 'master';
-  var CATEGORIES = ['AI·개발', '쇼핑·생활', '금융', '블로그·체험단', '기타'];
+  var CATEGORIES = ['AI·개발', '구글', '깃허브', '쇼핑·생활', '금융', '블로그·체험단', '기타'];
   var ALL_CATS = ['전체'].concat(CATEGORIES);
   var PIN_LENGTH = 6;
   var PBKDF2_ITERATIONS = 310000;
