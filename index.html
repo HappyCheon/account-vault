@@ -178,7 +178,7 @@
   .site-url.plain { color: #64748b; }
 
   .field { display: flex; align-items: center; gap: 6px 8px; flex-wrap: wrap; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 7px 10px; }
-  .field-label { flex: 0 0 46px; font-size: .72rem; font-weight: 800; color: #64748b; }
+  .field-label { flex: 0 0 auto; min-width: 46px; font-size: .72rem; font-weight: 800; color: #64748b; white-space: nowrap; }
   .field-value { flex: 1 1 90px; min-width: 0; font-size: .92rem; overflow-wrap: anywhere; word-break: break-all; }
   .field-value.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
   .field-value.pw { letter-spacing: .12em; color: #475569; }
@@ -234,7 +234,7 @@
     .tbtn { padding: 6px 8px; font-size: .74rem; }
     .pin-input { font-size: 1.6rem; letter-spacing: .34em; padding-left: 12px; }
     .card { padding: 13px; }
-    .field-label { flex-basis: 42px; }
+    .field-label { min-width: 42px; }
     .modal { padding: 10px; }
     .modal-card { padding: 16px 14px 14px; border-radius: 16px; }
   }
